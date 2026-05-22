@@ -1,0 +1,17 @@
+# Ignore archives and backups
+*.zip
+*.tar.gz
+*.tgz
+*.rar
+logo_backup.png
+
+# Ignore OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Ignore local server / testing scripts
+serve.py
+verify_pages_load.py
+verify_menu_buttons.py

@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQs | Shree Ganesh Dry Cleaners - Dry Cleaning Questions Answered | Kota</title>
+  <meta name="description" content="Frequently asked questions about dry cleaning, laundry, saree care, pricing & pickup at Shree Ganesh Dry Cleaners Kota. Find answers about our services, turnaround time, stain removal & more.">
+  <meta name="keywords" content="dry cleaning FAQs Kota, laundry service questions, dry cleaner pickup query, Shree Ganesh Dry Cleaners FAQ, dry cleaning price questions, saree cleaning FAQ">
+  <meta name="author" content="Shree Ganesh Dry Cleaners">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shreeganeshdrycleaners.com/faqs.html">
+  <meta property="og:title" content="FAQs | Shree Ganesh Dry Cleaners - Dry Cleaning Questions Answered | Kota">
+  <meta property="og:description" content="Got questions about dry cleaning? Find answers about our services, pricing, pickup, turnaround time & more. Shree Ganesh Dry Cleaners, Keshavpura, Kota.">
+  <meta property="og:type" content="website">
+    <meta property="og:image" content="https://shreeganeshdrycleaners.com/images/logo.png">
+  <meta property="og:url" content="https://shreeganeshdrycleaners.com/faqs.html">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    /* Premium FAQ Redesign Custom Styles */
+    .faq-search-section {
+      max-width: 800px;
+      margin: -2rem auto 3rem;
+      padding: 0 6%;
+      text-align: center;
+      position: relative;
+      z-index: 10;
+    }
+
+    .faq-search-wrapper {
+      position: relative;
+      background: var(--primary-light);
+      border: 1px solid var(--border-light);
+      border-radius: 50px;
+      padding: 6px 6px 6px 24px;
+      display: flex;
+      align-items: center;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+    }
+
+    .faq-search-wrapper:focus-within {
+      border-color: var(--accent);
+      box-shadow: 0 0 20px rgba(201, 168, 76, 0.2);
+    }
+
+    .faq-search-wrapper i.search-icon {
+      color: var(--accent);
+      font-size: 1.2rem;
+      margin-right: 14px;
+    }
+
+    .faq-search-wrapper input {
+      background: transparent;
+      border: none;
+      outline: none;
+      color: var(--white);
+      font-size: 1.05rem;
+      font-family: inherit;
+      width: 100%;
+      padding: 10px 0;
+    }
+
+    .faq-search-wrapper input::placeholder {
+      color: var(--text-muted);
+      opacity: 0.8;
+    }
+
+    /* Filter Badges */
+    .faq-filters {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 1.5rem;
+    }
+
+    .filter-badge {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 8px 18px;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition);
+      user-select: none;
+    }
+
+    .filter-badge:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--white);
+      border-color: var(--border-light);
+    }
+
+    .filter-badge.active {
+      background: var(--accent);
+      color: var(--text-dark);
+      border-color: var(--accent);
+      font-weight: 600;
+      box-shadow: 0 4px 15px rgba(201, 168, 76, 0.3);
+    }
+
+    /* Category Blocks & Grid Layout */
+    .faq-layout-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 6% 4rem;
+    }
+
+    .faq-cat-group {
+      background: rgba(19, 26, 46, 0.4);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 2rem;
+      backdrop-filter: blur(10px);
+      transition: var(--transition);
+    }
+
+    .faq-cat-group:hover {
+      border-color: rgba(201, 168, 76, 0.2);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .faq-cat-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 1.8rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.8rem;
+    }
+
+    .faq-cat-header i {
+      color: var(--accent);
+      font-size: 1.5rem;
+      background: rgba(201, 168, 76, 0.1);
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+    }
+
+    .faq-cat-header h2 {
+      font-size: 1.3rem;
+      color: var(--white);
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+    }
+
+    /* Accordion Custom Styling */
+    .faq-item-redesign {
+      background: rgba(26, 37, 64, 0.5);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    .faq-item-redesign:hover {
+      background: rgba(26, 37, 64, 0.85);
+      border-color: rgba(255, 255, 255, 0.15);
+    }
+
+    .faq-item-redesign.open {
+      border-color: var(--accent);
+      background: rgba(26, 37, 64, 0.95);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    }
+
+    .faq-btn {
+      width: 100%;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 1.02rem;
+      font-weight: 500;
+      text-align: left;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      user-select: none;
+      transition: var(--transition);
+    }
+
+    .faq-item-redesign.open .faq-btn {
+      color: var(--white);
+      font-weight: 600;
+    }
+
+    .faq-btn i {
+      color: var(--accent);
+      font-size: 0.85rem;
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      margin-left: 15px;
+      background: rgba(255, 255, 255, 0.03);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--border);
+    }
+
+    .faq-item-redesign.open .faq-btn i {
+      transform: rotate(180deg);
+      background: var(--accent);
+      color: var(--text-dark);
+      border-color: var(--accent);
+    }
+
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), padding 0.35s ease;
+      padding: 0 20px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    .faq-item-redesign.open .faq-content {
+      max-height: 300px;
+      padding: 0 20px 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.03);
+      padding-top: 12px;
+    }
+
+    .faq-content strong {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .faq-content a {
+      color: var(--accent);
+      text-decoration: underline;
+      font-weight: 500;
+    }
+
+    .faq-content a:hover {
+      color: var(--white);
+    }
+
+    /* Highlight matching search text */
+    mark {
+      background: rgba(201, 168, 76, 0.3);
+      color: var(--white);
+      border-radius: 2px;
+      padding: 0 2px;
+    }
+
+    /* No results message */
+    .no-results {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: rgba(19, 26, 46, 0.4);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      margin-bottom: 2rem;
+      display: none;
+    }
+
+    .no-results i {
+      font-size: 3rem;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      opacity: 0.7;
+    }
+
+    .no-results h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .no-results p {
+      color: var(--text-muted);
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .faq-search-section {
+        margin: -1rem auto 2rem;
+      }
+      .faq-search-wrapper {
+        padding: 4px 4px 4px 18px;
+      }
+      .faq-cat-group {
+        padding: 1.5rem;
+      }
+      .faq-btn {
+        font-size: 0.95rem;
+        padding: 14px 16px;
+      }
+    }
+  </style>
+
+  <!-- Schema: FAQPage + LocalBusiness + BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Kya hum 'Dry Clean Only' wale kapdo ko ghar par normal wash kar sakte hain?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Hum strongly recommend karte hain ki aap 'Dry Clean Only' garments ko ghar par normal wash na karein. Aisa karne se fabric ka texture kharab ho sakta hai, colors dull ho sakte hain, aur kapda shrink (sikud) ya stretch ho sakta hai. Suits aur heavy sarees ko hamesha professional dry cleaning hi den."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dry cleaning dene se pehle mujhe kya check karna chahiye?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Kapde dene se pehle pocket zaroor check kar lein (paise, keys, coins). Agar kapde par koi loose button ho, tear ho, ya koi specific stain ho, toh delivery boy ya counter par pehle hi bata dein taki hum spotting treatment kar sakein."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kya dry cleaning se kapde shrink (sukad) ya loose ho sakte hain?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nahi, professional dry cleaning se kapde shrink nahi hote. Yeh ek water-free process hai jisme special chemical solvents ka use hota hai. Shrinkage aamtaur par paani aur heat se hoti hai, isliye sensitive aur custom fabrics ke liye dry cleaning sabse safe method hai."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dry clean hone ke baad kapdo ko plastic cover mein hi store rakhna chahiye?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nahi, delivery ke plastic covers sirf transportation ke dauran dust aur humidity se bachane ke liye hote hain. Hamesha kapdo ko plastic bag se nikaal kar store karein, ya fir breathable cloth garment bags ka use karein, taki fabric ko hawa mile aur smell na ho."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Suits aur heavy blankets ko saal mein kitni baar dry clean karwana chahiye?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Suits ko har 3-4 baar wear karne ke baad aur heavy blankets/woolens ko winter season khatam hone ke baad store karne se pehle dry clean karwana chahiye. Isse unme lage pasine aur odors permanent stains ya damage nahi banate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dry cleaning aur laundry mein kya difference hai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Laundry mein kapde paani aur detergent se dhoye jaate hain (regular washing). Dry cleaning mein paani ki jagah chemical solvent use hota hai jo delicate fabrics jaise silk, wool, suit, saree ke liye safe hai. Dry cleaning stains aur oil-based dirt ko better remove karti hai bina kapde ko damage kiye."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kya aap free pickup and delivery service provide karte hain?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Haan, hum Keshavpura aur nearby areas mein free doorstep pickup aur delivery provide karte hain. Bas call ya WhatsApp karo — 9950-456693 par. Hamara delivery boy aapke ghar se kapde collect karega aur cleaning ke baad deliver karega."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dry cleaning mein kitna time lagta hai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Normal dry cleaning mein 2-3 din lagte hain. Urgent service ke liye hum 24-hour express delivery bhi provide karte hain (extra charge applicable). Saree, coat-suit jaise heavy garments ke liye 3-4 din lag sakte hain."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Shirt press karne ka kitna charge hai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Shirt steam press ka charge sirf ₹10 per shirt hai. Pant press ₹10, T-shirt press sirf ₹7. Ye Kota mein sabse competitive price hai. Hum steam press machine use karte hain jisse crisp, sharp finish milti hai."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kya aap saree dry cleaning karte hain? Embroidery wali saree safe hai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Haan, hum saree dry cleaning specialist hain. Silk, cotton, designer, embroidery, zari work — sab types ki saree ke liye alag-alag process use karte hain. Embroidery wali saree ke liye gentle solvent aur soft hand-finishing use hoti hai. Aapki expensive saree bilkul safe hai."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Aap kis-kis area mein service provide karte hain?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Humara shop Keshavpura, Kota (near Happy Arcade Mall) mein hai. Hum Keshavpura, Dadabari, Talwandi, Kunhadi, Vigyan Nagar, Borekheda aur nearby areas mein pickup-delivery provide karte hain. Door ke areas ke liye call karke confirm karein."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Coat-suit dry cleaning ka kitna charge hai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "2-piece suit (coat + pant) dry cleaning ₹250 se start hai. 3-piece suit (coat + pant + jacket/waistcoat) ₹300 se. Blazer single dry cleaning ₹180 se. Price fabric aur condition par depend karta hai."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kya mushkil stain (oil, curry, ink, red wine) nikal sakte hain?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Haan, hum expert stain removal specialists hain. Oil stain, curry stain, ink stain, red wine stain — humare paas har type ke stain ke liye specialized chemical aur process hai. Jitna fresh stain hoga, utna easy nikalna. Purane stain bhi hum try karte hain."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Sunday ko shop open rehti hai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Haan, Shree Ganesh Dry Cleaners roz khula rehta hai — Monday to Sunday, 9:00 AM to 8:30 PM. Sunday ko bhi pickup-delivery available hai. Humare yahan weekly off nahi hai."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Shoe cleaning service charge kya hai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Formal shoe cleaning ₹90 se start hai. Sports shoe / sneaker deep cleaning ₹120 se. Leather shoe conditioning and polish ₹150. Sab shoes hand-cleaned hote hain, machine nahi use hoti."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Carpet ya durrie ki cleaning ka kitna charge hai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Carpet cleaning rate ₹25-₹40 per square foot se start hai (size, fabric aur condition ke hisaab se). Durrie cleaning ₹20/sq.ft. se. Aap photo WhatsApp par bhejo, hum exact quote denge."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Payment kaise karein? Cash, online, UPI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Hum cash, Google Pay, PhonePe, Paytm — sab accept karte hain. Delivery ke time payment kar sakte hain. Regular customers ke liye monthly billing ka bhi option hai."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kya laundry service regular basis par available hai?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Haan, hum weekly aur monthly laundry packages bhi provide karte hain. Regular customers ke liye special discount bhi hai. Waise bhi har pickup-delivery free hai."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Deliver hone ke baad agar kapde mein koi problem ho toh?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Customer satisfaction is our priority. Agar koi bhi problem ho — stain reh gaya, press sahi nahi hui, ya koi aur issue — hum free mein dobara service karte hain. Bas turant inform karein."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Aapke yahan kapde kaise pack hote hain?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sab garments ko premium poly-cover mein pack karte hain. Shirts ko hanger par fold karte hain, saree ko tissue paper ke saath fold karte hain, suit-coat ko hanger cover mein. Packaging dekh ke hi quality pata chal jaati hai."
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Shree Ganesh Dry Cleaners",
+    "image": "https://shreeganeshdrycleaners.com/logo.png",
+    "telephone": "+919950456693",
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "863, Keshavpura, Sector 4",
+      "addressLocality": "Kota",
+      "addressRegion": "Rajasthan",
+      "postalCode": "324009",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 25.143289,
+      "longitude": 75.834600
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "09:00",
+      "closes": "20:30"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "187"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://shreeganeshdrycleaners.com/" },
+      { "@type": "ListItem", "position": 2, "name": "FAQs", "item": "https://shreeganeshdrycleaners.com/faqs.html" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919950456693?text=Hi%2C%20I%20have%20a%20question%20about%20your%20services" class="float-wa" target="_blank" rel="noopener" aria-label="WhatsApp Chat">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <!-- Floating Actions -->
+  <a href="https://maps.google.com/?q=Shree+Ganesh+Dry+Cleaners+Keshavpura+Kota+Rajasthan+324009" class="float-dir" target="_blank" rel="noopener" aria-label="Get Directions"><i class="fas fa-map-marker-alt"></i></a>
+  <a href="tel:9950456693" class="float-call" aria-label="Call Now">
+    <i class="fas fa-phone-alt"></i>
+  </a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img class="brand-logo" src="images/logo.png" alt="Shree Ganesh Dry Cleaners Logo">
+      <div class="logo-text">
+        <span class="logo-title">Shree Ganesh</span>
+        <span class="logo-subtitle">DRY CLEANERS</span>
+      </div>
+    </a>
+    <button class="mobile-menu-btn" aria-label="Open Menu" aria-expanded="false" aria-haspopup="true" aria-controls="nav-menu"><i class="fas fa-bars"></i></button>
+    <ul class="nav-menu" id="nav-menu" role="menubar">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="pricing.html" class="nav-link">Price List</a></li>
+      <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+      <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+      <li><a href="faqs.html" class="nav-link active">FAQs</a></li>
+      <li><a href="blog.html" class="nav-link">Blog</a></li>
+      <li><a href="recommended-products.html" class="nav-link">Shop</a></li>
+      <li><a href="tel:9950456693" class="cta-btn"><i class="fas fa-phone-alt"></i> 9950-456693</a></li>
+    </ul>
+  </header>
+
+  <!-- ===== BREADCRUMB ===== -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="index.html">Home</a> <span class="breadcrumb-sep">›</span> <span>FAQs</span>
+  </nav>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero fade-in">
+    <h1>Frequently Asked Questions</h1>
+    <div class="divider"></div>
+    <p>Dry cleaning, laundry, pricing, pickup — aapke har sawaal ka jawab yahan hai. Simple filters ya search bar use karke apna answer jaldi dhundhein.</p>
+  </section>
+
+  <!-- ===== SEARCH & FILTER ===== -->
+  <section class="faq-search-section fade-in">
+    <div class="faq-search-wrapper">
+      <i class="fas fa-search search-icon"></i>
+      <input type="text" id="faq-search" placeholder="Type here to search (e.g. Saree, Price, Timing)...">
+    </div>
+    <div class="faq-filters">
+      <div class="filter-badge active" data-filter="all">All Questions</div>
+      <div class="filter-badge" data-filter="general">General</div>
+      <div class="filter-badge" data-filter="timing">Timing & Pay</div>
+      <div class="filter-badge" data-filter="pricing">Price List</div>
+      <div class="filter-badge" data-filter="care">Garment Care</div>
+      <div class="filter-badge" data-filter="bulk">Bulk Packages</div>
+    </div>
+  </section>
+
+  <!-- ===== MAIN FAQ GRID ===== -->
+  <section class="container" style="min-height: 400px;">
+    
+    <!-- No Results Message -->
+    <div class="no-results" id="no-results-msg">
+      <i class="fas fa-search-minus"></i>
+      <h3>No Match Found</h3>
+      <p>Aapke search query ke matching koi question nahi mila. Humein direct phone karke ya WhatsApp par puchhein!</p>
+      <a href="tel:9950456693" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Call Now: 9950456693</a>
+    </div>
+
+    <div class="faq-layout-grid" id="faq-grid">
+      
+      <!-- Category 1: General -->
+      <div class="faq-cat-group" data-cat="general">
+        <div class="faq-cat-header">
+          <i class="fas fa-tshirt"></i>
+          <h2>General Service Questions</h2>
+        </div>
+        <div class="faq-accordion-list">
+          
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Dry cleaning aur laundry mein kya difference hai?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Laundry mein kapde <strong>paani aur detergent</strong> se dhoye jaate hain (regular washing). Dry cleaning mein paani ki jagah <strong>chemical solvent</strong> use hota hai jo delicate fabrics jaise silk, wool, suit, saree ke liye safe hai. Dry cleaning stains aur oil-based dirt ko better remove karti hai bina kapde ko damage kiye.</p>
+            </div>
+          </div>
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Kya hum 'Dry Clean Only' wale kapdo ko ghar par normal wash kar sakte hain?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Hum strongly recommend karte hain ki aap <strong>'Dry Clean Only'</strong> garments ko ghar par normal wash na karein. Aisa karne se fabric ka texture kharab ho sakta hai, colors dull ho sakte hain, aur kapda shrink (sikud) ya stretch ho sakta hai. Suits aur heavy sarees ko hamesha professional dry cleaning hi den.</p>
+            </div>
+          </div>
+
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Kya aap free pickup and delivery service provide karte hain?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Haan, hum <strong>Keshavpura aur nearby areas</strong> mein free doorstep pickup aur delivery provide karte hain. Bas call ya WhatsApp karo — <strong>9950-456693</strong> par. Hamara delivery boy aapke ghar se kapde collect karega aur cleaning ke baad neatly packed deliver karega. Koi extra delivery charges nahi hain!</p>
+            </div>
+          </div>
+
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Aap kis-kis area mein service provide karte hain?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Humara shop <strong>Keshavpura, Kota (near Happy Arcade Mall)</strong> mein hai. Hum Keshavpura, Dadabari, Talwandi, Kunhadi, Vigyan Nagar, Borekheda aur nearby areas mein pickup-delivery provide karte hain. Agar aap thode door hain, toh call karein — hum logistics arrange karne ki koshish karenge.</p>
+            </div>
+          </div>
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Dry cleaning dene se pehle mujhe kya check karna chahiye?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Kapde dene se pehle <strong>pocket zaroor check kar lein</strong> (paise, keys, coins). Agar kapde par koi loose button ho, tear ho, ya koi specific stain (jaise grease, ink, haldi) ho, toh delivery boy ya counter par pehle hi bata dein taki hum spotting treatment kar sakein.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Category 2: Timing & Pay -->
+      <div class="faq-cat-group" data-cat="timing">
+        <div class="faq-cat-header">
+          <i class="fas fa-clock"></i>
+          <h2>Timing & Payment</h2>
+        </div>
+        <div class="faq-accordion-list">
+          
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Dry cleaning mein kitna time lagta hai?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Normal dry cleaning mein <strong>2-3 din</strong> lagte hain. Urgent service ke liye hum <strong>24-hour express delivery</strong> bhi provide karte hain (extra charge lagta hai). Heavy wedding sarees ya embroidery coats ke liye 3-4 din lag sakte hain kyunki unhe extra processing time chahiye hota hai.</p>
+            </div>
+          </div>
+
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Sunday ko shop open rehti hai?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Haan, Shree Ganesh Dry Cleaners <strong>roz khula rehta hai</strong> — Monday to Sunday, <strong>9:00 AM to 8:30 PM</strong>. Sunday ko bhi pickup aur delivery fully active rehti hai, toh aap apne weekend par easily service le sakte hain.</p>
+            </div>
+          </div>
+
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Payment kaise karein? Cash, online, UPI?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Hum <strong>cash, Google Pay, PhonePe, Paytm, aur UPI</strong> accept karte hain. Aap kapde delivery hone ke baad payments kar sakte hain. Regular clients ke liye hum convenient monthly billing options bhi dete hain.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Category 3: Pricing -->
+      <div class="faq-cat-group" data-cat="pricing">
+        <div class="faq-cat-header">
+          <i class="fas fa-rupee-sign"></i>
+          <h2>Pricing & Charge Details</h2>
+        </div>
+        <div class="faq-accordion-list">
+          
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Shirt press karne ka kitna charge hai?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Shirt steam press ka charge sirf <strong>₹10 per shirt</strong> hai. Pant press ₹10, aur T-shirt press sirf ₹7. Hum professional industrial steam press use karte hain jisse iron marks nahi aate aur perfect finish milti hai. Detailed list ke liye hamara <a href="pricing.html">Price List page</a> check karein.</p>
+            </div>
+          </div>
+
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Coat-suit dry cleaning ka kitna charge hai?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p><strong>2-piece suit</strong> (coat + pant) dry cleaning <strong>₹250 se start</strong> hoti hai. <strong>3-piece suit</strong> ₹300 se, aur single Blazer dry cleaning ₹180 se start hoti hai. Rates fabric type aur work par depend karte hain.</p>
+            </div>
+          </div>
+
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Shoe cleaning service charge kya hai?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Formal leather shoes cleaning <strong>₹90 se start</strong> hoti hai. Sports shoes ya sneaker deep cleaning <strong>₹120 se</strong>, aur leather shoes conditioning with high-gloss polish ₹150 se. Hamare yahan shoes hand-clean hote hain taaki color fade na ho.</p>
+            </div>
+          </div>
+
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Carpet ya durrie ki cleaning ka kitna charge hai?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Carpet dry cleaning charges <strong>₹25 - ₹40 per sq. ft.</strong> hote hain (material ke hisab se). Durrie cleaning ₹20/sq.ft. se start hai. Aap carpet ka size aur raw photo WhatsApp par bhej kar instant price estimate le sakte hain.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Category 4: Garment Care -->
+      <div class="faq-cat-group" data-cat="care">
+        <div class="faq-cat-header">
+          <i class="fas fa-sparkles"></i>
+          <h2>Garment Care & Quality</h2>
+        </div>
+        <div class="faq-accordion-list">
+          
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Kya aap saree dry cleaning karte hain? Embroidery wali saree safe hai?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Haan, hum **Saree Dry Cleaning specialists** hain. Banarasi Silk, Georgette, Cotton, embroidery work, zari aur stonework wali costly designer sarees ko hum special eco-friendly mild solvents aur manual hand-finishing technique se clean karte hain. Aapki saree bilkul surakshit (safe) rahegi. Rate ₹180 se start hai.</p>
+            </div>
+          </div>
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Kya dry cleaning se kapde shrink (sukad) ya loose ho sakte hain?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p><strong>Nahi, professional dry cleaning se kapde shrink nahi hote.</strong> Yeh ek water-free process hai jisme special chemical solvents ka use hota hai. Shrinkage aamtaur par paani aur heat se hoti hai, isliye sensitive aur custom fabrics ke liye dry cleaning sabse safe method hai.</p>
+            </div>
+          </div>
+
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Kya mushkil stain (oil, curry, ink, wine) nikal sakte hain?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Haan, hamare paas tough stains (oil, turmeric/haldi, tea, coffee, ink, blood) ke liye specialized spotting chemicals hain. <strong>Jitna jaldi aap stain lagne ke baad kapda denge, utna hi 100% stain clean hone ka chance badh jata hai.</strong> Purane stains par bhi hum safe treatment try karte hain.</p>
+            </div>
+          </div>
+
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Aapke yahan kapde kaise pack hote hain?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Hum sabhi clean garments ko **premium plastic dust-covers** mein pack karte hain. Shirts aur suits ko hangers par diya jata hai, expensive designer sarees ko folding mein tissue-paper protection ke saath packing milti hai taaki creases kharab na hon.</p>
+            </div>
+          </div>
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Dry clean hone ke baad kapdo ko plastic cover mein hi store rakhna chahiye?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Nahi, delivery ke plastic covers sirf transportation ke dauran dust aur humidity se bachane ke liye hote hain. Hamesha kapdo ko <strong>plastic bag se nikaal kar store karein</strong>, ya fir breathable cloth garment bags ka use karein, taki fabric ko hawa mile aur smell na ho.</p>
+            </div>
+          </div>
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Suits aur heavy blankets ko saal mein kitni baar dry clean karwana chahiye?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Suits ko har <strong>3-4 baar wear karne ke baad</strong> aur heavy blankets/woolens ko winter season khatam hone ke baad store karne se pehle dry clean karwana chahiye. Isse unme lage pasine aur odors permanent stains ya damage nahi banate.</p>
+            </div>
+          </div>
+
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Deliver hone ke baad agar kapde mein koi problem ho toh?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Customer satisfaction hamari top priority hai. Agar delivery ke baad kisi press mein wrinkle reh gaya ho, ya stain proper clear na ho, toh hum <strong>free of cost dobara service</strong> karte hain. Bas hume contact karein, hamara delivery boy wapas collect kar lega.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Category 5: Bulk / Packages -->
+      <div class="faq-cat-group" data-cat="bulk">
+        <div class="faq-cat-header">
+          <i class="fas fa-box-open"></i>
+          <h2>Regular & Bulk Packages</h2>
+        </div>
+        <div class="faq-accordion-list">
+          
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Kya laundry service regular basis par available hai?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Haan, families aur students ke liye hum <strong>weekly aur monthly laundry subscription packages</strong> provide karte hain. Isme aapke schedule ke hisab se (jaise alternate days pickup) dry-clean aur washing bundle standard discount par kiye jaate hain.</p>
+            </div>
+          </div>
+
+          <div class="faq-item-redesign">
+            <button class="faq-btn">
+              <span>Bulk order (shaadi, function ke kapde) ke liye koi discount hai?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-content">
+              <p>Haan, agar family functions, festivals, ya marriages ke bulk orders (20+ heavy garments) hain, toh hum **special bulk rates** offer karte hain. Please pre-book karein call ya WhatsApp (9950-456693) par, taaki expert processing time safe rahe.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== STILL HAVE QUESTIONS ===== -->
+  <section class="cta-banner fade-in">
+    <h2>Didn't Find Your Answer?</h2>
+    <p>Koi aur sawal? Call ya WhatsApp karo — hum turant jawab denge. Ya shop par aake directly baat karein.</p>
+    <div class="cta-buttons">
+      <a href="tel:9950456693" class="btn-gold"><i class="fas fa-phone-alt"></i> Call Now: 9950-456693</a>
+      <a href="https://wa.me/919950456693?text=Hi%2C%20I%20have%20a%20question" class="btn-gold btn-outline" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp Pe Puchho</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Shree Ganesh Dry Cleaners</h4>
+        <p>Kota ka trusted dry cleaner — 10+ years of expert garment care. Dry Cleaning, Laundry, Saree, Coat, Shoe, Carpet — sab ke liye professional service.</p>
+        <p><i class="fas fa-map-marker-alt"></i> 863, Keshavpura, Sector 4, Kota, Rajasthan 324009</p>
+        <p><i class="fas fa-phone"></i> <a href="tel:9950456693">9950-456693</a></p>
+        <p><i class="fas fa-clock"></i> रोज़ 9:00 AM – 9:00 PM</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">All Services</a></li>
+          <li><a href="pricing.html">Price List</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="faqs.html">FAQs</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="dry-cleaning-service-kota.html">Dry Cleaning</a></li>
+          <li><a href="laundry-service-kota.html">Laundry Service</a></li>
+          <li><a href="saree-dry-cleaning-kota.html">Saree Dry Cleaning</a></li>
+          <li><a href="coat-dry-cleaning-kota.html">Coat & Suit Cleaning</a></li>
+          <li><a href="shoe-cleaning-service-kota.html">Shoe Cleaning</a></li>
+          <li><a href="carpet-cleaning-service-kota.html">Carpet Cleaning</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="https://maps.app.goo.gl/2CET2PLKk7V8Wr288" target="_blank" rel="noopener" aria-label="Google Maps"><i class="fab fa-google"></i></a>
+          <a href="https://wa.me/919950456693" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="tel:9950456693" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Shree Ganesh Dry Cleaners — Keshavpura, Kota, Rajasthan. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Accordion and Filter/Search script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const faqItems = document.querySelectorAll('.faq-item-redesign');
+      const searchInput = document.getElementById('faq-search');
+      const filterBadges = document.querySelectorAll('.filter-badge');
+      const catGroups = document.querySelectorAll('.faq-cat-group');
+      const noResultsMsg = document.getElementById('no-results-msg');
+
+      // 1. Accordion Toggle Logic (Single Open behavior)
+      faqItems.forEach(item => {
+        const button = item.querySelector('.faq-btn');
+        button.addEventListener('click', () => {
+          const isOpen = item.classList.contains('open');
+          
+          // Close all items in the same list
+          const parentList = item.closest('.faq-accordion-list');
+          parentList.querySelectorAll('.faq-item-redesign').forEach(i => {
+            i.classList.remove('open');
+          });
+
+          if (!isOpen) {
+            item.classList.add('open');
+          }
+        });
+      });
+
+      // 2. Filter & Search Combined Logic
+      function filterFAQs() {
+        const searchText = searchInput.value.toLowerCase().trim();
+        const activeFilter = document.querySelector('.filter-badge.active').getAttribute('data-filter');
+        let visibleGroupsCount = 0;
+        let totalVisibleItems = 0;
+
+        catGroups.forEach(group => {
+          const groupCat = group.getAttribute('data-cat');
+          const items = group.querySelectorAll('.faq-item-redesign');
+          let groupVisibleItems = 0;
+
+          // Check if category matches filter badge
+          const isCatMatch = (activeFilter === 'all' || activeFilter === groupCat);
+
+          items.forEach(item => {
+            const questionText = item.querySelector('.faq-btn span').textContent.toLowerCase();
+            const answerText = item.querySelector('.faq-content').textContent.toLowerCase();
+            
+            // Check if search matches
+            const isSearchMatch = !searchText || questionText.includes(searchText) || answerText.includes(searchText);
+
+            if (isCatMatch && isSearchMatch) {
+              item.style.display = 'block';
+              groupVisibleItems++;
+              totalVisibleItems++;
+              
+              // Optional: Highlight search text in question
+              const span = item.querySelector('.faq-btn span');
+              const originalText = span.textContent;
+              if (searchText && originalText.toLowerCase().includes(searchText)) {
+                const regex = new RegExp(`(${searchText})`, 'gi');
+                span.innerHTML = originalText.replace(regex, '<mark>$1</mark>');
+              } else {
+                span.innerHTML = originalText;
+              }
+            } else {
+              item.style.display = 'none';
+              item.classList.remove('open'); // close if hidden
+            }
+          });
+
+          // Show/Hide category group based on item visibility
+          if (groupVisibleItems > 0) {
+            group.style.display = 'block';
+            visibleGroupsCount++;
+          } else {
+            group.style.display = 'none';
+          }
+        });
+
+        // Show/Hide "No Results" message
+        if (totalVisibleItems === 0) {
+          noResultsMsg.style.display = 'block';
+        } else {
+          noResultsMsg.style.display = 'none';
+        }
+      }
+
+      // Input Event Listener
+      searchInput.addEventListener('input', filterFAQs);
+
+      // Filter Badge Event Listener
+      filterBadges.forEach(badge => {
+        badge.addEventListener('click', () => {
+          filterBadges.forEach(b => b.classList.remove('active'));
+          badge.classList.add('active');
+          filterFAQs();
+        });
+      });
+    });
+  </script>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
