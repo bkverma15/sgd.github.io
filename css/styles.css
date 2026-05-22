@@ -179,6 +179,11 @@ ul { list-style: none; }
   width: 56px; height: 56px;
   border-radius: 8px;
   object-fit: contain;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 4px;
   transition: var(--transition);
 }
 
@@ -858,6 +863,12 @@ footer .footer-logo {
   width: 80px; height: 80px;
   border-radius: 10px;
   margin: 0 auto 16px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 6px;
+  object-fit: contain;
 }
 
 footer h3 {
